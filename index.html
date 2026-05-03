@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Engenharia: Foguete PET Aeroespacial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Projeto Foguete de Garrafa PET</h1>
+            <p>Guia de construção passo a passo para o seu primeiro lançamento</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="card">
+            <h2>📦 Materiais Necessários</h2>
+            <div class="materiais-grid">
+                <ul>
+                    <li>2 Garrafas PET</li>
+                    <li>1 Cano de esgoto de 40mm (7cm)</li>
+                    <li>Canos de 20mm (3x 25cm e 2x 12,5cm)</li>
+                    <li>2 Joelhos de 20mm e 1 "T" de 20mm</li>
+                    <li>1 Abraçadeira de metal e 4 de plástico (enforca gato)</li>
+                </ul>
+                <ul>
+                    <li>Fita isolante e Cola de cano</li>
+                    <li>2 Bexigas</li>
+                    <li>Cartolina ou Papelão (para aletas)</li>
+                    <li>Bomba com compressor e bico de ar</li>
+                    <li>Arame (para trava de gatilho)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>🚀 Fase 1: Construção da Base (PVC)</h2>
+            
+            <div class="instrucao">
+                <div class="texto">
+                    <h3>1. Montagem dos Apoios Laterais</h3>
+                    <p>Cole o menor cano (12,5cm) em um lado do joelho e o maior (25cm) no outro lado, formando um "L". Repita o mesmo com o outro joelho.</p>
+                </div>
+            </div>
+
+            <div class="instrucao">
+                <div class="texto">
+                    <h3>2. Conexão Central</h3>
+                    <p>Pegue os dois suportes em "L" e cole o lado do cano menor nas saídas laterais do "T". O cano que sobrou (25cm) vai no buraco do meio em um <strong>ângulo de 45 graus</strong>.</p>
+                </div>
+                <img src="base0.jpeg" alt="Base finalizada">
+            </div>
+        </section>
+
+        <section>
+            <h2>🚀 Fase 2: O Foguete e Aerodinâmica</h2>
+
+            <div class="instrucao">
+                <div class="texto">
+                    <h3>3. Corpo e Lastro</h3>
+                    <p>Corte a parte de cima de uma garrafa e cole na parte debaixo da outra. <strong>Importante:</strong> Coloque 80g de água ou pedrinhas dentro de uma bexiga na ponta para garantir o movimento oblíquo perfeito.</p>
+                </div>
+                <img src="foquete.jpg" alt="Corpo do foguete">
+            </div>
+
+            <div class="instrucao">
+                <div class="texto">
+                    <h3>4. Aletas (Estabilizadores)</h3>
+                    <p>No papelão, faça retângulos de 8x12cm. Marque 2cm para as abas de colagem e corte em diagonal para formar triângulos. Cole 4 aletas na base da garrafa com distâncias iguais.</p>
+                </div>
+                <img src="aletas.png" alt="Corte das aletas">
+            </div>
+
+            <div class="instrucao">
+                <div class="texto">
+                    <h3>5. O Bico</h3>
+                    <p>Faça um círculo grande, corte até o meio e enrole para formar um cone. Cole no bico onde está a bexiga com o peso.</p>
+                </div>
+                <img src="bico.jpg" alt="Bico do foguete">
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>🛰️ Fase 3: Sistema de Trava e Disparo</h2>
+            <p>Use a parte da boca de uma bexiga no cano do meio e prenda com fita isolante. Coloque as 4 abraçadeiras de plástico em volta do gargalo e segure-as com a abraçadeira de metal. Faça dois furos no cano de esgoto de 40mm e passe o arame para criar o gatilho de puxar.</p>
+            <div class="image-center">
+                <img src="base.jpeg" alt="Sistema de trava" style="max-width: 100%; border-radius: 10px;">
+            </div>
+        </section>
+
+        <div class="cta">
+            <button id="btn-lançar" onclick="lancar()">🚀 TESTAR PRESSÃO</button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Projeto Educativo - Engenharia Caseira 2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
